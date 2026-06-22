@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Underage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(PersonBirthdate)),
+    ADDMONTHS(PersonBirthdate, 216) &gt; TODAY(),
+    ISBLANK(Guarantor__c) 
+)</errorConditionFormula>
+    <errorMessage>Il cliente è minorenne. Per poter procedere con il salvataggio è obbligatorio indicare un Garante.</errorMessage>
+</ValidationRule>

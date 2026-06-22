@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_won_non_selezionabile</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISCHANGED(StageName),
+ISPICKVAL(StageName,&quot;Closed Won&quot;),
+ISBLANK(Financial_Service__c))</errorConditionFormula>
+    <errorDisplayField>Financial_Service__c</errorDisplayField>
+    <errorMessage>Errore: campo Financial Service vuoto</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CodiceAlfanumerico</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(TaxCode__c)),
+    NOT(REGEX(TaxCode__c, &quot;^[a-zA-Z0-9]{16}$&quot;))
+)</errorConditionFormula>
+    <errorDisplayField>TaxCode__c</errorDisplayField>
+    <errorMessage>Codice inserito non valido.</errorMessage>
+</ValidationRule>
